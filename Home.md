@@ -1,1 +1,1 @@
-Welcome to the sharpotserver wiki!
+As soon as we have some more data and development, we'll for sure fill this up with more info and tutorials to help you guys help us to develop and also improve our project! Stay tuned! 
